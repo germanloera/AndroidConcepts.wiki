@@ -57,8 +57,9 @@ new Observer() {
 ## RxJava Operators
 Now that we have implemented a basic Observable with an Observer, we can take a look at the different operators in RxJava. Operators allow you to manipulate the data that was emitted or create new Observables.
 
-Operators for creating Observables
-* **Create**: This operator creates an Observable from scratch by calling observer methods programmatically. An emitter is provided through which we can call the respective interface methods when needed.
+# Operators for creating Observables
+## Create 
+This operator creates an Observable from scratch by calling observer methods programmatically. An emitter is provided through which we can call the respective interface methods when needed.
 
 Sample Implementation: The below sample creates an Observable using **Observable.create()** method. The create() method does not have an option to pass values. So we have to create the list beforehand and perform operations on the list inside the onNext() method. The below code will print each item from the list.
 
